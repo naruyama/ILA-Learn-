@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ILA English Learning</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="phone">
+
+
+<header>
+
+<img src="images/logo.jpg" class="logo">
+
+<h2>ILA English</h2>
+
+<p>Learn English Anytime, Anywhere</p>
+
+</header>
+
+
+
+
+<div class="content">
+
+
+<section id="home" class="screen active">
+
+
+<div class="hero">
+
+<h2>
+Welcome Student 👋
+</h2>
+
+<p>
+Continue your English learning journey.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Learning Progress
+</h3>
+
+
+<progress 
+id="progressBar"
+value="20"
+max="100">
+</progress>
+
+
+<p id="progressText">
+20% Completed
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+🔔 Notification
+</h3>
+
+<p>
+New vocabulary lesson available!
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="courses" class="screen">
+
+
+<h2>Courses</h2>
+
+
+<div class="card">
+
+<h3>
+Beginner English
+</h3>
+
+<p>
+Basic English grammar and vocabulary.
+</p>
+
+
+<button onclick="enroll('Beginner English')">
+Enroll
+</button>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Speaking Practice
+</h3>
+
+<p>
+Improve your speaking skills.
+</p>
+
+
+<button onclick="enroll('Speaking Practice')">
+Enroll
+</button>
+
+
+</div>
+
+
+
+<p id="status"></p>
+
+
+
+</section>
+
+
+
+
+
+<section id="lessons" class="screen">
+
+
+<h2>
+Video Lesson
+</h2>
+
+
+<div class="video">
+
+
+<iframe
+
+src="https://www.youtube.com/embed/oCOQsr6m0fY"
+
+allowfullscreen>
+
+</iframe>
+
+
+</div>
+
+
+
+<button onclick="finishLesson()">
+
+Complete Lesson
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+<section id="quiz" class="screen">
+
+
+<h2>
+Quiz
+</h2>
+
+
+<div class="card">
+
+
+<p>
+Which sentence is correct?
+</p>
+
+
+
+<button onclick="answer(false)">
+She go school
+</button>
+
+
+<button onclick="answer(true)">
+She goes to school
+</button>
+
+
+
+<button onclick="answer(false)">
+She going school
+</button>
+
+
+
+<h3 id="result"></h3>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="profile" class="screen">
+
+
+<h2>
+Profile
+</h2>
+
+
+<div class="card">
+
+
+<p>
+👤 Student
+</p>
+
+
+<p>
+Progress:
+<span id="profileProgress">
+20%
+</span>
+
+</p>
+
+
+</div>
+
+
+
+<button onclick="resetApp()">
+
+Reset Progress
+
+</button>
+
+
+</section>
+
+
+
+</div>
+
+
+
+
+
+
+<nav>
+
+
+<button onclick="showPage('home')">
+🏠
+</button>
+
+
+<button onclick="showPage('courses')">
+📚
+</button>
+
+
+<button onclick="showPage('lessons')">
+🎥
+</button>
+
+
+<button onclick="showPage('quiz')">
+❓
+</button>
+
+
+<button onclick="showPage('profile')">
+👤
+</button>
+
+
+
+</nav>
+
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
